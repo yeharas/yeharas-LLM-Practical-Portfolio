@@ -23,6 +23,7 @@ What I took from the module as a whole is in [Final-Reflection.md](Final-Reflect
 LLM-Practical-Portfolio/
 ├── README.md
 ├── Final-Reflection.md
+├── requirements.txt
 ├── pyrefly.toml
 ├── Lab-01-Machine-Learning/
 │   ├── README.md
@@ -42,7 +43,6 @@ LLM-Practical-Portfolio/
 │   └── screenshots/
 ├── Lab-05-RAG-Pipeline/
 │   ├── README.md
-│   ├── requirements.txt
 │   ├── notebooks/
 │   ├── group-activity/
 │   └── screenshots/
@@ -61,7 +61,7 @@ LLM-Practical-Portfolio/
 
 - Labs 1, 3, 5, and 6 ran on Windows 11 with **Python 3.12**.
 - Labs 5 and 6 require [Ollama](https://ollama.com) running locally with `llama3.2:3b` and `qwen3-embedding:0.6b` pulled.
-- Dependencies for Labs 5 and 6 are listed in [`Lab-05-RAG-Pipeline/requirements.txt`](Lab-05-RAG-Pipeline/requirements.txt) and [`Lab-06-AI-Agents/requirements.txt`](Lab-06-AI-Agents/requirements.txt).
+- Dependencies for Labs 5 and 6 are listed in [`requirements.txt`](requirements.txt) and [`Lab-06-AI-Agents/requirements.txt`](Lab-06-AI-Agents/requirements.txt).
 - Specific run commands for each lab are in that folder's `README.md`.
 
 ## Not in this repository
