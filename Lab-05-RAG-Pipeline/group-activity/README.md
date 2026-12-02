@@ -17,7 +17,7 @@
 | [`Technical_Report.md`](Technical_Report.md) | Technical report covering architecture, methodology, verified quantitative comparisons, and limitations |
 | [`results/`](results/) | `architecture_diagram.png`, `benchmark_comparison.png`, `benchmark_summary.csv`, `benchmark_summary.json`, `distance_ablation.csv`, `per_query_results.csv` |
 
-*(Shared university PDFs and the ChromaDB vector store reside in [`../data/`](../data/) and `../chroma_db/`, and Python dependencies are listed in [`../../requirements.txt`](../../requirements.txt).)*
+*(Shared university PDFs and the ChromaDB vector store reside in [`../data/`](../data/) and `../chroma_db/`, and Python dependencies are listed in [`../requirements.txt`](../requirements.txt).)*
 
 ---
 
@@ -26,7 +26,7 @@
 From `Lab-05-RAG-Pipeline/group-activity/`:
 
 ```powershell
-pip install -r ../../requirements.txt
+pip install -r ../requirements.txt
 python evaluate_rag.py
 streamlit run app.py
 ```

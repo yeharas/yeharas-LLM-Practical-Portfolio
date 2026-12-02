@@ -1,15 +1,62 @@
-langchain>=0.3.0
-langchain-community>=0.3.0
-langchain-ollama>=0.2.0
-langchain-chroma>=0.2.0
-chromadb>=1.0.0
-rank-bm25>=0.2.2
-sentence-transformers>=3.0.0
-pymupdf>=1.24.0
-python-docx>=1.1.0
-streamlit>=1.40.0
-python-dotenv>=1.0.0
-matplotlib>=3.9.0
-pandas>=2.2.0
-requests>=2.32.0
-ipywidgets>=8.1.0
+# General requirements for all labs (Labs 1-6), Python 3.12, Windows 11.
+# Versions are the ones installed when the labs were run.
+# Install: pip install -r requirements.txt
+# Lab 5 and Lab 6 also have their own requirements.txt with only that lab's packages.
+#
+# torch: for GPU (CUDA 12.4) install with
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+
+# Notebooks
+ipykernel==7.4.0
+ipywidgets==8.1.9
+
+# Lab 01 - Machine learning (sentiment analysis)
+numpy==2.5.4
+pandas==3.1.1
+matplotlib==3.11.2
+seaborn==0.13.2
+nltk==3.10.4
+scikit-learn==1.9.1
+
+# Lab 03 - Tiny Transformer
+torch==2.6.0
+datasets==5.2.0
+gradio==6.33.0
+
+# Lab 04 - LoRA / QLoRA fine-tuning
+transformers==5.24.1
+peft==0.22.0
+trl==1.19.0
+accelerate==1.16.0
+bitsandbytes==0.50.2
+evaluate==0.4.6
+rouge_score==0.1.2
+bert_score==0.3.13
+sacrebleu==2.6.0
+
+# Lab 05 - RAG pipeline + Group 1 hybrid retrieval
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-community==0.4.2
+langchain-ollama==1.2.0
+langchain-chroma==1.2.0
+langchain-text-splitters==1.2.0
+chromadb==1.5.9
+rank-bm25==0.2.2
+sentence-transformers==6.3.0
+pymupdf==2.2
+python-docx==1.2.0
+python-dotenv==1.2.4
+streamlit==1.67.0
+requests==2.34.2
+
+# Lab 06 - Tool-using AI agents
+ollama==0.6.3
+pydantic==2.14.4
+psutil==7.2.2
+pyautogui==0.9.54
+pygetwindow==0.0.9
+google-api-python-client==2.202.0
+google-auth==2.63.1
+google-auth-httplib2==0.4.4
+google-auth-oauthlib==1.5.0

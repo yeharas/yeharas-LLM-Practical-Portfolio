@@ -28,7 +28,7 @@ This laboratory session covers two progressive stages of building a **University
 | :--- | :--- |
 | **Working enhanced RAG application** | [`group-activity/app.py`](group-activity/app.py) & [`group-activity/hybrid_rag.py`](group-activity/hybrid_rag.py) (Streamlit UI with live mode toggle) |
 | **Proposed architecture diagram** | [`group-activity/results/architecture_diagram.png`](group-activity/results/architecture_diagram.png) |
-| **Source code & setup instructions** | [`../requirements.txt`](../requirements.txt) & Setup section below |
+| **Source code & setup instructions** | [`requirements.txt`](requirements.txt) & Setup section below |
 | **Evaluation dataset (24 queries, 5 PDFs)** | [`group-activity/eval_dataset.json`](group-activity/eval_dataset.json) & [`data/`](data/) |
 | **Experimental comparison results** | [`group-activity/results/benchmark_summary.csv`](group-activity/results/benchmark_summary.csv), [`group-activity/results/per_query_results.csv`](group-activity/results/per_query_results.csv), [`group-activity/results/distance_ablation.csv`](group-activity/results/distance_ablation.csv), [`group-activity/results/benchmark_comparison.png`](group-activity/results/benchmark_comparison.png) |
 | **Technical report** | [`group-activity/Technical_Report.md`](group-activity/Technical_Report.md) |
@@ -100,8 +100,8 @@ Tested across **5 real university PDFs** (`169` total chunks: `UGC_Computing_Awa
    ```
 2. **Install Python dependencies:**
    ```powershell
-   pip install -r requirements.txt
    cd Lab-05-RAG-Pipeline
+   pip install -r requirements.txt
    ```
 3. **Run the Group 1 Evaluation Benchmark:**
    ```powershell
