@@ -3,7 +3,7 @@
 **Course:** PUSL3205 — Large Language Models and Generative AI  
 **Author:** Alahapperuma Senarathna (`10967067`)  
 **Notebook Path:** [`notebooks/lab3_tiny_transformer.ipynb`](notebooks/lab3_tiny_transformer.ipynb)  
-**Checkpoint Directory:** [`notebooks/tiny_transformer_checkpoint/`](notebooks/tiny_transformer_checkpoint/)  
+**Checkpoint Directory:** `notebooks/tiny_transformer_checkpoint/` (created when Task 11 runs; not committed because `*.pt` weights are excluded by `.gitignore`)  
 
 ---
 
@@ -30,7 +30,7 @@ The implementation is structured sequentially across 12 distinct sections in [`n
 - Analyzed story character lengths and structural syntax typical of children's narratives.
 
 ### Step 2: Preprocessing & Character-Level Tokenizer
-- Extracted unique characters across the corpus to build a discrete vocabulary ($\approx 80$ characters, including uppercase, lowercase, punctuation, digits, and spaces).
+- Extracted unique characters across the corpus to build a discrete vocabulary (**90** characters, including uppercase, lowercase, punctuation, digits, and spaces).
 - Built two-way lookup mappings:
   - `stoi`: Character to integer token index mapping.
   - `itos`: Integer token index to character mapping.
@@ -78,8 +78,8 @@ $$
 
 ### Step 8: Quantitative Evaluation & Perplexity
 - Evaluated final model performance on hold-out validation splits:
-  - Final Validation Loss: **$\approx 1.83 - 1.95$**
-  - Validation Perplexity: $\text{PPL} = \exp(\text{loss}) \approx \mathbf{6.2 - 7.0}$ (compared to random baseline of $\approx 80$).
+  - Final Validation Loss: **$\approx 1.01$** (averaged over 100 validation batches)
+  - Validation Perplexity: $\text{PPL} = \exp(\text{loss}) \approx \mathbf{2.74}$ (compared to a random-guess baseline of 90, the vocabulary size).
 
 ### Step 9: Autoregressive Story Generation
 - Implemented `generate_text()` with top-$k$ filtering ($k = 20$) and temperature scaling:
@@ -137,8 +137,8 @@ The laboratory findings and execution artifacts are documented through the follo
 | :---: | :---: |
 | ![Training Logs](results/03_Training.png) | ![Loss Curves](results/04_Loss_Curve.png) |
 
-- **Initial Loss:** $\approx 4.38$ (approximating theoretical random guessing $-\ln(1 / 80) \approx 4.38$).
-- **Final Validation Loss:** $\approx 1.88$ ($\text{PPL} \approx 6.55$), demonstrating that the character-level Transformer successfully learned English phonotactics, orthography, and syntactic patterns.
+- **Starting Point:** An untrained model guessing uniformly over 90 characters would score $-\ln(1/90) \approx 4.50$; after the first epoch (200 steps) validation loss was already $\approx 2.13$.
+- **Final Validation Loss:** $\approx 1.01$ after 15 epochs ($\text{PPL} \approx 2.74$), with train and validation loss staying close together (no clear overfitting), demonstrating that the character-level Transformer successfully learned English phonotactics, orthography, and syntactic patterns.
 
 ---
 
@@ -156,8 +156,10 @@ The laboratory findings and execution artifacts are documented through the follo
 
 ### 3.4 Ablation Study (Hyperparameter Experiments)
 Comparing depth, head count, and training duration confirmed theoretical expectations:
-- Deeper models ($N=4$) significantly outperformed single-layer networks ($N=1$) by learning hierarchical feature abstractions.
-- 4 heads balanced representation diversity without starving individual head dimension sizes ($d_k = 32$).
+- **Training time mattered most:** the 4-layer model trained for only 2 epochs reached val loss $\approx 2.03$ (PPL $\approx 7.6$) versus $\approx 1.36$ after 5 epochs, and its samples were mostly misspelled words.
+- **Depth helped, but only modestly at 5 epochs:** 1 layer / 2 heads reached $\approx 1.41$, while 2 layers / 4 heads ($\approx 1.33$) and 4 layers / 4 heads ($\approx 1.36$) were close. With such short training the larger model had not yet pulled ahead; the full 15-epoch 4-layer run reached $\approx 1.01$.
+- **More heads was not better:** 4 layers / 8 heads ($\approx 1.38$) was slightly worse than 4 heads, likely because each head gets only $d_k = 16$ dimensions instead of 32.
+- Exact values vary slightly between runs because training batches are sampled randomly.
 
 | Evidence 06: Model Ablation Experiments |
 | :---: |
@@ -190,7 +192,7 @@ The implementation highlighted several key mechanisms essential for stable Trans
 - **Causal Masking:** Crucial for autoregressive models; without the lower-triangular causal mask, tokens attend to future ground-truth positions, causing training loss to drop trivially while rendering generation useless.
 - **Pre-Layer Normalization (`Pre-LN`):** Applying LayerNorm *before* attention and MLP blocks keeps activations well-scaled, enabling stable gradient flow without vanishing gradients.
 - **Residual Skip Connections:** Additive shortcuts ($x + \text{sublayer}(x)$) provide an unobstructed highway for backpropagation, allowing deeper stacks of decoder blocks to train smoothly.
-- **Weight Tying:** Sharing weights between `wte` and `lm_head` reduced total parameters by $\approx 10,000$ and regularized the representation space.
+- **Weight Tying:** Sharing weights between `tok_emb` and `lm_head` removed $90 \times 128 \approx 11.5\text{K}$ parameters and regularized the representation space.
 - **Cosine LR Scheduling & AdamW:** Cosine annealing prevented late-stage oscillation around loss minima, while decoupled weight decay prevented individual weights from blowing up.
 
 ---

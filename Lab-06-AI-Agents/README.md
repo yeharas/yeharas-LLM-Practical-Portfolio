@@ -78,7 +78,19 @@ python part_d_calendar_agent.py   # requires credentials.json in Lab-06-AI-Agent
 
 ---
 
-## 5. Learning Outcomes
+## 5. Observations
+
+- **Tool selection was mostly reliable for clear requests.** With short, specific tool docstrings, `llama3.2:3b` picked the correct tool and arguments for direct queries (e.g. `calculator` with `{'expression': '8*4'}` → 32, `get_todays_schedule` with `{}`), and the printed `[TOOL SELECTED]` / `[TOOL ARGUMENTS]` / `[TOOL RESULT]` trace made each decision easy to verify.
+- **The final answer can contradict the tool result.** In Part D the calendar tool correctly added *LLM and Gen AI Exam* on **2026-12-03** (visible in Google Calendar), but the agent's reply told the user it was added for "tomorrow, 2026-12-04". A 3B model can misreport a correct tool output, so tool results should be shown to the user or checked against the real system rather than trusting the summary alone.
+- **Memory needed a grounding filter.** Without `_is_grounded()`, the fact-extraction step sometimes "remembered" details from the prompt's own examples (such as the name *Alex*) or wrote facts like "not mentioned". Requiring each stored fact to share a word with the user's actual message stopped these from reaching `student_memory.db`; afterwards the agent correctly recalled "Your name is Yehara" and "You study AI" across turns and restarts.
+- **Short-term vs. long-term memory have different jobs.** The rolling `chat_history[-10:]` window keeps the prompt small but forgets older turns, while SQLite keeps durable facts. Searching memory with a vague query (e.g. `'student'`) returns every stored fact, which is fine with a few facts but would need ranking as the database grows.
+- **GUI automation is fragile.** Calculator and Notepad tools depend on window titles, focus and timing (`pygetwindow` / `pyautogui`); if a window opens slowly or loses focus, keystrokes go to the wrong place. API-based tools (Google Calendar) were far more predictable than screen automation.
+- **Practical setup issues.** Google OAuth needed `credentials.json` + `token.json` (kept out of Git via `.gitignore`), and Calendar requests timed out on Windows over IPv6 until an IPv4 socket fallback (`_ensure_ipv4_socket`) was added. Part C reuses the Lab 05 `chroma_db`, so that index must be built first.
+- **Safety.** Tools that create files or calendar events act on the real system, so in a real assistant these should require user confirmation before executing.
+
+---
+
+## 6. Learning Outcomes
 - **Tool-Calling Agents:** Designing clear tool docstrings and safely dispatching LLM-generated arguments.
 - **Stateful Memory:** Combining rolling short-term history, grounded SQLite long-term memory, and working memory.
 - **Compound AI Systems:** Coordinating local LLMs (`llama3.2:3b`), vector search (`ChromaDB`), desktop automation (`pyautogui`), and external OAuth2 APIs (`Google Calendar`).
