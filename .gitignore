@@ -54,3 +54,6 @@ Thumbs.db
 credentials.json
 client_secret*.json
 token.json
+
+# Editor settings
+.vscode/
