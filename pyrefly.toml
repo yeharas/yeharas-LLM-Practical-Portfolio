@@ -1,0 +1,4 @@
+preset = "basic"
+python-interpreter-path = "C:/Users/User/AppData/Local/Programs/Python/Python312/python.exe"
+python-version = "3.12"
+search-path = [".", "Lab-05-RAG-Pipeline/group-activity", "Lab-06-AI-Agents"]

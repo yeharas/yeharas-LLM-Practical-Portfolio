@@ -1,0 +1,4 @@
+approach,answerable_queries,unanswerable_queries,runs_per_query,recall_at_1,recall_at_3,recall_at_5,mrr,fact_correctness,llm_judge_correctness,abstention_accuracy,avg_retrieval_latency_s,avg_generation_latency_s,avg_total_latency_s
+baseline_dense,20,4,3,0.7,0.95,1.0,0.8208,0.8889,0.8583,1.0,0.0841,0.6762,0.7603
+hybrid_rrf,20,4,3,0.85,1.0,1.0,0.925,0.9167,0.9333,1.0,0.065,0.7761,0.8411
+hybrid_rerank,20,4,3,0.9,1.0,1.0,0.9417,0.8833,0.8833,1.0,0.5634,0.7239,1.2873

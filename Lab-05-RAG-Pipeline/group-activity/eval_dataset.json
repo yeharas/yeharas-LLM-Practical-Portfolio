@@ -1,0 +1,242 @@
+[
+  {
+    "id": "Q01",
+    "category": "Exact Module Code",
+    "answerable": true,
+    "question": "What is the module code, credit value, and type of Programming Languages and Compiler Design in Computer Science?",
+    "reference_answer": "CS305.3, 3 credits, Core module in Year 03 of BSc (Hons) in Computer Science.",
+    "supporting_source": "UGC_Computing_Awards_Handbook.pdf",
+    "supporting_page": 13,
+    "required_facts": [["cs305.3"], ["core"], ["3 credits", "credit value: 3", "credit value is 3", "value of 3", "3\n"]]
+  },
+  {
+    "id": "Q02",
+    "category": "Exact Module Code",
+    "answerable": true,
+    "question": "Which Year 03 Software Engineering module has code SE309.3, and what is its credit value?",
+    "reference_answer": "Software Verification and Validation (SE309.3), 3 credits, Core.",
+    "supporting_source": "UGC_Computing_Awards_Handbook.pdf",
+    "supporting_page": 10,
+    "required_facts": [["software verification and validation"], ["3 credits", "credit value is 3", "value is 3", "is 3"]]
+  },
+  {
+    "id": "Q03",
+    "category": "Exact Module Code",
+    "answerable": true,
+    "question": "What is the module name and credit value of CN406.3 in Computer Networks Year 04?",
+    "reference_answer": "Disaster Recovery and High Availability Techniques (CN406.3), 3 credits.",
+    "supporting_source": "UGC_Computing_Awards_Handbook.pdf",
+    "supporting_page": 17,
+    "required_facts": [["disaster recovery and high availability techniques"], ["3 credits", "credit value is 3", "credit value: 3", "value of 3", "is 3"]]
+  },
+  {
+    "id": "Q04",
+    "category": "Exact Module Code",
+    "answerable": true,
+    "question": "What is the credit value and type of MM 1029 Dissertation in BSc in Multimedia Year 03?",
+    "reference_answer": "MM 1029 Dissertation has a credit value of 5 credits and is a Core module.",
+    "supporting_source": "UGC_Computing_Awards_Handbook.pdf",
+    "supporting_page": 19,
+    "required_facts": [["5 credits", "value is 5", "value of 5", "credit value: 5", "is 5"], ["core"]]
+  },
+  {
+    "id": "Q05",
+    "category": "Exact Module Code",
+    "answerable": true,
+    "question": "Which degree programme offers CS406.3 Bio Informatics, and is it Core or Elective?",
+    "reference_answer": "BSc (Hons) in Computer Science (Year 04) offers CS406.3 Bio Informatics as a 3-credit Elective module.",
+    "supporting_source": "UGC_Computing_Awards_Handbook.pdf",
+    "supporting_page": 14,
+    "required_facts": [["computer science"], ["elective"]]
+  },
+  {
+    "id": "Q06",
+    "category": "Exact Module Code",
+    "answerable": true,
+    "question": "In Computer Science Year 03, what module has code CS302.3 and is it Core or Elective?",
+    "reference_answer": "CS302.3 is Cryptography, 3 credits, Elective.",
+    "supporting_source": "UGC_Computing_Awards_Handbook.pdf",
+    "supporting_page": 13,
+    "required_facts": [["cryptography"], ["elective"]]
+  },
+  {
+    "id": "Q07",
+    "category": "Policy & Footnote",
+    "answerable": true,
+    "question": "Does the Internship module contribute to the GPA calculation for award classification?",
+    "reference_answer": "No, the Internship module does not contribute to the GPA calculation for award classification, but it contributes to the credit requirement at Level 3.",
+    "supporting_source": "UGC_Computing_Awards_Handbook.pdf",
+    "supporting_page": 8,
+    "required_facts": [["does not contribute", "no,"], ["gpa"], ["level 3"]]
+  },
+  {
+    "id": "Q08",
+    "category": "Technical Command",
+    "answerable": true,
+    "question": "What exact Python command is given in Lab sheet 5 to create the rag_env virtual environment?",
+    "reference_answer": "py -3.12 -m venv rag_env",
+    "supporting_source": "Lab sheet 5.pdf",
+    "supporting_page": 1,
+    "required_facts": [["py -3.12 -m venv rag_env"]]
+  },
+  {
+    "id": "Q09",
+    "category": "Technical Stack",
+    "answerable": true,
+    "question": "Which LLM and embedding model are installed via Ollama in Lab 5?",
+    "reference_answer": "Llama 3.2 3B as the LLM and Qwen3 Embedding 0.6B as the embedding model.",
+    "supporting_source": "Lab sheet 5.pdf",
+    "supporting_page": 2,
+    "required_facts": [["llama 3.2"], ["qwen3"]]
+  },
+  {
+    "id": "Q10",
+    "category": "Evaluation Spec",
+    "answerable": true,
+    "question": "What evaluation metrics must Group 1 compare against basic RAG in the Hybrid Retrieval and Reranking activity?",
+    "reference_answer": "Group 1 must compare Recall@5, MRR, answer correctness, and latency against basic RAG.",
+    "supporting_source": "Lab sheet 5.pdf",
+    "supporting_page": 6,
+    "required_facts": [["recall@5"], ["mrr"], ["latency"]]
+  },
+  {
+    "id": "Q11",
+    "category": "Technical Command",
+    "answerable": true,
+    "question": "Which Docker port and local URL are used in Lab 6 Part E to run n8n locally?",
+    "reference_answer": "Port 5678 (-p 5678:5678), accessible locally at http://localhost:5678/.",
+    "supporting_source": "Lab sheet 6.pdf",
+    "supporting_page": 6,
+    "required_facts": [["5678"], ["localhost:5678"]]
+  },
+  {
+    "id": "Q12",
+    "category": "Multi-Doc Concept",
+    "answerable": true,
+    "question": "In Lab 6 Part C, what three tools does the RAG-powered AI Agent have access to?",
+    "reference_answer": "Calculator Tool, Memory Search Tool, and RAG Search Tool.",
+    "supporting_source": "Lab sheet 6.pdf",
+    "supporting_page": 4,
+    "required_facts": [["calculator"], ["memory search"], ["rag search"]]
+  },
+  {
+    "id": "Q13",
+    "category": "Semantic / Overview",
+    "answerable": true,
+    "question": "Which three international partner universities work with NSBM Faculty of Computing?",
+    "reference_answer": "University College Dublin in Ireland, University of Plymouth in UK, and Victoria University in Australia.",
+    "supporting_source": "UGC_Computing_Awards_Handbook.pdf",
+    "supporting_page": 2,
+    "required_facts": [["university college dublin"], ["university of plymouth"], ["victoria university"]]
+  },
+  {
+    "id": "Q14",
+    "category": "Semantic / Overview",
+    "answerable": true,
+    "question": "How long is the BSc in Multimedia degree programme and how long is its mandatory internship?",
+    "reference_answer": "The BSc in Multimedia is a 3-year degree program with a mandatory 90-day internship program in the 3rd year.",
+    "supporting_source": "UGC_Computing_Awards_Handbook.pdf",
+    "supporting_page": 18,
+    "required_facts": [["3 years", "3-year", "three-year", "three year"], ["90-day", "90 day"]]
+  },
+  {
+    "id": "Q15",
+    "category": "Exact Identifier",
+    "answerable": true,
+    "question": "What are the official email address and phone number of NSBM Faculty of Computing?",
+    "reference_answer": "Email: soc@nsbm.lk and Phone: 0115446000.",
+    "supporting_source": "UGC_Computing_Awards_Handbook.pdf",
+    "supporting_page": 1,
+    "required_facts": [["soc@nsbm.lk"], ["0115446000"]]
+  },
+  {
+    "id": "Q16",
+    "category": "Exact Module Code",
+    "answerable": true,
+    "question": "Who is the module leader for PUSL3123 AI and Machine Learning and what is the assessment split between W1 and W2?",
+    "reference_answer": "Module leader is Dr Vivek Singh; assessment is 100% coursework split into W1: 50% Set Exercises and W2: 50% Report.",
+    "supporting_source": "ai-ml coursework.pdf",
+    "supporting_page": 1,
+    "required_facts": [["vivek singh"], ["50%"]]
+  },
+  {
+    "id": "Q17",
+    "category": "Specific Deadline",
+    "answerable": true,
+    "question": "What is the exact submission deadline date and time for Set Exercises (50%) in COMP2000?",
+    "reference_answer": "(16:00) 7/12/2027, with feedback within 20 working days.",
+    "supporting_source": "ai-ml coursework.pdf",
+    "supporting_page": 2,
+    "required_facts": [["7/12/2027"], ["16:00"]]
+  },
+  {
+    "id": "Q18",
+    "category": "Coursework Topic",
+    "answerable": true,
+    "question": "Which image classification dataset is required for Assessment 1 Set Exercises (MLP and CNN classifiers)?",
+    "reference_answer": "The CIFAR-10 image classification dataset.",
+    "supporting_source": "ai-ml coursework.pdf",
+    "supporting_page": 5,
+    "required_facts": [["cifar-10", "cifar10"]]
+  },
+  {
+    "id": "Q19",
+    "category": "Formatting Guideline",
+    "answerable": true,
+    "question": "According to the Final Year Project Handbook layout guidelines, what font family, font size, and line spacing must be used for the main text?",
+    "reference_answer": "Times New Roman font, size 12pt, with 1.5 line spacing.",
+    "supporting_source": "Handbook-of-Final-Year-Research-Project.pdf",
+    "supporting_page": 10,
+    "required_facts": [["times new roman"], ["12pt", "12 pt"], ["1.5"]]
+  },
+  {
+    "id": "Q20",
+    "category": "Project Duration & Printing",
+    "answerable": true,
+    "question": "How many weeks should the final year research project/industrial training be completed within, and how many hard-bound copies of the report are generally required?",
+    "reference_answer": "Completed within 15 weeks (one semester, full-time), and students are generally required to produce three hard-bound copies printed single-sided on 80 gsm A4 paper.",
+    "supporting_source": "Handbook-of-Final-Year-Research-Project.pdf",
+    "supporting_page": 4,
+    "required_facts": [["15 weeks"], ["three hard-bound", "three copies", "3 hard-bound", "3 copies", "three"]]
+  },
+  {
+    "id": "Q21",
+    "category": "Unanswerable / Abstention",
+    "answerable": false,
+    "question": "What is the annual tuition fee in LKR for the BSc (Hons) in Software Engineering degree at NSBM?",
+    "reference_answer": "Not found in the provided documents (the system should abstain).",
+    "supporting_source": null,
+    "supporting_page": null,
+    "required_facts": []
+  },
+  {
+    "id": "Q22",
+    "category": "Unanswerable / Abstention",
+    "answerable": false,
+    "question": "What is the Wi-Fi password for the student computer laboratories?",
+    "reference_answer": "Not found in the provided documents (the system should abstain).",
+    "supporting_source": null,
+    "supporting_page": null,
+    "required_facts": []
+  },
+  {
+    "id": "Q23",
+    "category": "Unanswerable / Abstention",
+    "answerable": false,
+    "question": "Who won the 2018 FIFA World Cup?",
+    "reference_answer": "Not found in the provided documents (the system should abstain).",
+    "supporting_source": null,
+    "supporting_page": null,
+    "required_facts": []
+  },
+  {
+    "id": "Q24",
+    "category": "Unanswerable / Abstention",
+    "answerable": false,
+    "question": "What is the campus cafeteria lunch menu on Fridays?",
+    "reference_answer": "Not found in the provided documents (the system should abstain).",
+    "supporting_source": null,
+    "supporting_page": null,
+    "required_facts": []
+  }
+]

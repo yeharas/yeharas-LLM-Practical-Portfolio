@@ -1,0 +1,3 @@
+distance_metric,recall_at_1,recall_at_3,recall_at_5,mrr,avg_retrieval_latency_s
+l2,0.7,0.95,1.0,0.8208,0.062
+cosine,0.7,0.95,1.0,0.8208,0.057
